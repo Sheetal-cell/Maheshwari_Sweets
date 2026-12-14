@@ -16,6 +16,8 @@ The concept focuses on **everyday consumption, smaller affordable portions, loca
 
 **[https://maheshwarisweets.vercel.app/](https://maheshwarisweets.vercel.app/)**
 
+- **[Open Packaging Studio](https://maheshwarisweets.vercel.app/packaging.html)** — explore and customise Maheshwari Sweets packaging concepts, box formats, materials, finishes, motifs and inserts. Export a design preview as PNG or its configuration as JSON.
+
 Open the deployed prototype to explore the storefront, build a custom mithai box, place a demo order and process it through the staff dashboard.
 
 ## ✨ Key Features
